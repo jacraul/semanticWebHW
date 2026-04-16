@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="RecipeSystem">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Recipes">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Recipe" maxOccurs="unbounded" minOccurs="0">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="Title" type="xs:string"/>
+                                        <xs:element name="Cuisine1" type="xs:string"/>
+                                        <xs:element name="Cuisine2" type="xs:string"/>
+                                        <xs:element name="Difficulty" type="xs:string"/>
+                                    </xs:sequence>
+                                    <xs:attribute name="id" type="xs:string" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="Users">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="User" maxOccurs="unbounded" minOccurs="0">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="Name" type="xs:string"/>
+                                        <xs:element name="Surname" type="xs:string"/>
+                                        <xs:element name="SkillLevel" type="xs:string"/>
+                                        <xs:element name="PreferredCuisine" type="xs:string"/>
+                                    </xs:sequence>
+                                    <xs:attribute name="id" type="xs:string" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
